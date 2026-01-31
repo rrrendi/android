@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "197174259571",
+    "project_id": "giftwish-3bea7",
+    "storage_bucket": "giftwish-3bea7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:197174259571:android:8293174f8e2b0f72b71f06",
+        "android_client_info": {
+          "package_name": "com.app.giftwish"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCG2zNWYFUEKUq03hjO2NDVqETTE5yGObk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
